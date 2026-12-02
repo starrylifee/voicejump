@@ -91,6 +91,7 @@ p {
 }
 
 #start-screen {
+    overflow-y: auto;
     width: min(92%, 520px);
     height: calc(100% - 24px);
     padding: 16px 18px;
